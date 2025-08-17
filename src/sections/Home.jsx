@@ -17,13 +17,13 @@ const Home = () => {
       </div>
       <style jsx>{`
         .animate-blob {
-          animation: blob 7s infinite
+          animation: blob 7s infinite;
         }
         .animation-delay-2000 {
-          animation-delay: 2s
+          animation-delay: 2s;
         }
         .animation-delay-4000 {
-          animation-delay: 4s
+          animation-delay: 4s;
         }
         @keyframes blob {
           0% { transform: translate(0px, 0px) scale(1) }
@@ -43,7 +43,7 @@ const Home = () => {
           <motion.h1
             className="text-4xl sm:text-6xl md:text-7xl font-bold tracking-tight mb-4"
           >
-            Hi, I'm <span className="gradient-text">Masoud Mahmoodi</span>
+            Hi, I'm <span className="gradient-text whitespace-nowrap">Masoud Mahmoodi</span>
           </motion.h1>
 
           <motion.p
@@ -60,7 +60,11 @@ const Home = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.4, duration: 0.8 }}
           >
-            <Button onClick={scrollToContact} size="lg" className="bg-primary text-primary-foreground hover:bg-primary/90 text-lg px-8 py-6 rounded-full">
+            <Button 
+              onClick={scrollToContact} 
+              size="lg" 
+              className="bg-primary text-primary-foreground hover:bg-primary/90 text-lg px-8 py-6 rounded-full"
+            >
               Get In Touch
             </Button>
           </motion.div>
